@@ -1,0 +1,1 @@
+export const CURRENT_SESSION = "chrona_current_session";
